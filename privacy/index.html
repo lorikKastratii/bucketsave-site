@@ -20,24 +20,26 @@
 </header>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated 31 July 2026</p>
+<p class="updated">Last updated 21 August 2026</p>
 
 <div class="callout">
   <p><strong>The short version.</strong> BucketSave stores the links you save and the account you save
   them under. There are no analytics, no tracking SDKs, and no advertising identifiers in the app. Your
-  saved library is private to your account, is never shown to other users, and is never sold or shared
-  with data brokers.</p>
+  saved library is private to your account, is never sold, and is never shared with data brokers. The
+  only things other people see are the ones you choose to share: your username, and posts you save into
+  a group.</p>
 </div>
 
 <h2>Who this is from</h2>
-<p>BucketSave is an iOS app made by Lorik Kastratii. Questions about this policy, or about data held
+<p>BucketSave is an iOS and Android app made by Lorik Kastratii. Questions about this policy, or about data held
 about you, go to <a href="mailto:lorik.kastrati@bk-solutions.info">lorik.kastrati@bk-solutions.info</a>.</p>
 
 <h2>What the app collects</h2>
 
 <h3>Account information</h3>
-<p>To create an account you provide an email address and a password. The email is stored so you can
-sign in and so we can contact you about your account. The password is never stored — it is put through
+<p>To create an account you provide an email address, a username and a password. The email is stored
+so you can sign in and so we can contact you about your account. The username is the handle other
+people use to find you. The password is never stored — it is put through
 a one-way bcrypt hash, and the original cannot be recovered from what is saved.</p>
 
 <h3>The things you save</h3>
@@ -50,10 +52,20 @@ a one-way bcrypt hash, and the original cannot be recovered from what is saved.<
   <li>the time the item was created and last changed</li>
 </ul>
 
+<h3>Friends, groups and shared saves</h3>
+<p>Your username is visible to anyone using the app, because that is how people find each other to
+send a friend request. BucketSave also stores who your friends are, which groups you belong to, and
+the invitations you have sent or received.</p>
+<p>A post you save into a group is visible to every member of that group, shown with the handle of
+whoever saved it. Posts saved to your own stash are not visible to anyone else. A post saved to the
+Vault is hidden behind a PIN of your choosing and stays out of your library, your search and your tag
+counts; the PIN itself is stored only as a one-way bcrypt hash.</p>
+
 <h2>What the app does not collect</h2>
 <ul>
   <li>No analytics or crash-reporting SDKs, and no third-party trackers. The app ships with none.</li>
-  <li>No advertising identifier (IDFA), and no advertising of any kind.</li>
+  <li>No advertising identifier &mdash; no IDFA on iOS, no Advertising ID on Android &mdash; and no
+  advertising of any kind.</li>
   <li>No location, contacts, photos, calendar, microphone, camera or health data.</li>
   <li>No social media account access. BucketSave reads a link you hand it through the share sheet — it
   never asks for your X, Instagram, Facebook, TikTok, Reddit or YouTube credentials, and it cannot see
@@ -73,13 +85,15 @@ about that public URL, nothing more.</p>
 <h2>Where the data is kept</h2>
 <p>Account and item data are stored in a PostgreSQL database hosted on Railway, a cloud hosting
 provider, which processes it on our behalf in order to run the service. Traffic between the app and the
-server is encrypted with HTTPS. On your device, the sign-in token is kept in the iOS Keychain, which is
-encrypted by the operating system.</p>
+server is encrypted with HTTPS. On your device, the sign-in token is kept in the iOS Keychain or the Android
+Keystore, which is encrypted by the operating system.</p>
 
 <h2>Who the data is shared with</h2>
 <p>BucketSave does not sell your data, does not share it for advertising, and does not hand it to data
 brokers. It is disclosed only in these cases:</p>
 <ul>
+  <li>to the other members of a group you save a post into, who see that post and the handle that
+  saved it</li>
   <li>to Railway, as the hosting provider that stores the database</li>
   <li>where the law requires it, such as a valid legal order</li>
 </ul>
@@ -87,9 +101,14 @@ brokers. It is disclosed only in these cases:</p>
 <h2>How long it is kept, and how to delete it</h2>
 <p>Your data is kept for as long as your account exists. Deleting an item or a collection removes it.
 Deleting your account removes your saved items and collections along with it.</p>
-<p>You can delete your account from inside the app at any time: tap <strong>Account</strong> at the top
-of your library, then <strong>Delete account</strong>. That removes your account and every item, tag
+<p>You can delete your account from inside the app at any time: open the <strong>You</strong> tab, then
+<strong>Delete account</strong>. That removes your account and every item, tag
 and collection saved under it immediately and permanently.</p>
+<p>If you have already uninstalled the app you can still have everything removed: email
+<a href="mailto:lorik.kastrati@bk-solutions.info">lorik.kastrati@bk-solutions.info</a> from the
+address you signed up with and ask for your account to be deleted. No reinstall is needed, and the
+account and everything in it is deleted within 30 days.</p>
+
 <p>To ask for a copy of the data held about your account, email
 <a href="mailto:lorik.kastrati@bk-solutions.info">lorik.kastrati@bk-solutions.info</a> from the
 address you signed up with.</p>
